@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Calculo de Notas</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='calcnota.css'>
+    <script src='calcnota.js'></script>
+</head>
+<body>
+    <div class="form-entradas">
+        <form>
+            <div class="centralizar">
+                <b>Cálculo da Média </b>
+            </div>
+            <div>
+                <label>Nota 1:</label>
+                <input type="text" name="nota1" id="nota1" placeholder="Digite nota entre 0 - 100">
+            </div>
+            <div>
+                <label>Nota 2:</label>
+                <input type="text" name="nota2" id="nota2" placeholder="Digite Nota entre 0 - 100">
+            </div>
+            <div class="centralizar">
+                <input type="button" name="btcalcular" id="btcalcular" value="Calcular" onclick="calcular()">
+            </div>
+            <div>
+                <label>Média Final:</label>
+                <input type="number" name="mf" id="mf">
+            </div>
+            <div>
+                <label>Situação: &nbsp;&nbsp;&nbsp;</label>
+                <input type="text" name="situacao" id="situacao">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
